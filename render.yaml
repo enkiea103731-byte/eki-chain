@@ -4,3 +4,4 @@ services:
     env: docker
     dockerfilePath: ./Dockerfile
     plan: free
+    dockerCommand: python3 /proxy.py
